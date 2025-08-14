@@ -1,0 +1,43 @@
+p
+	- firstname
+	- lastname
+	- age
+swero 
+	- name
+	- type
+	-size
+
+record:
+	total
+	
+lx
+sweroAction
+	- patient data
+	- swero data
+	- volume
+	- time to run
+	- drop fact.
+	- real time drop 
+	- status
+	- calculateDPM
+	- total drops
+	- nurse id
+user:
+	fullname
+	username
+	password
+
+0.0001
+70 = 50 - 	
+
+70= drop/60
+drop = 40*60
+
+dg = 90
+time = 60
+drop = ?
+50deg/time
+
+deg = drp * time
+
+80 = 
